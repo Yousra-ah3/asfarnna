@@ -1,0 +1,51 @@
+import 'package:asfarnna/Features/passengers/presentation/view/widget/custom_text_field_add_passengers.dart';
+import 'package:asfarnna/core/utils/style.dart';
+import 'package:asfarnna/core/widget/default_button.dart';
+import 'package:awesome_icons/awesome_icons.dart';
+import 'package:flutter/material.dart';
+
+class EditPassengersViewBody extends StatelessWidget {
+  const EditPassengersViewBody({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return  SingleChildScrollView(
+      child: Center(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 24),
+          child: Column(
+            children: [
+              Text('تعديل بياناتك', style: Styles.textStyle18),
+              Text(
+                'قم بتعديل بياناتك بشكل صحيح',
+                style: Styles.textStyle14.copyWith(color: Colors.grey),
+              ),
+              SizedBox(height: 26),
+
+              CustomAddPassengersTextField(
+                hintText: 'الإسم كامل',
+                icon: Icons.person,
+            keyboardType: TextInputType.name,
+
+              ),
+              CustomAddPassengersTextField(
+                hintText: 'رقم الهاتف',
+                icon: Icons.phone,
+              ),
+              CustomAddPassengersTextField(
+                hintText: 'رقم جواز السفر',
+                icon:  FontAwesomeIcons.idCard,
+              ),
+              CustomAddPassengersTextField(
+                hintText: ' تاريخ الميلاد ',
+                icon: Icons.calendar_today,
+              ),
+              SizedBox(height: 26),
+              DefaultButton(text: 'تعديل ', press: () {}),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

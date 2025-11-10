@@ -1,0 +1,44 @@
+import 'package:asfarnna/constant.dart';
+import 'package:flutter/material.dart';
+
+class SlidingText extends StatelessWidget {
+  const SlidingText({super.key, required this.slidingAnimation});
+
+  final Animation<Offset> slidingAnimation;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: slidingAnimation,
+      builder: (context, _) {
+        return SlideTransition(
+          position: slidingAnimation,
+
+          child: Column(
+            children: [
+              const Text(
+                'أسفارنا',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 32,
+                  fontFamily: kAlmarai,
+                ),
+              ),
+              SizedBox(height: 8),
+              const Text(
+                'وجهتك الأفضل لسفر سهل ومريح',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: kSecondColor,
+                  fontSize: 16,
+                  fontFamily: kAlmarai,
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
