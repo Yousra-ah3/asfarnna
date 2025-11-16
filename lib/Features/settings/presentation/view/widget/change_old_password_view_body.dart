@@ -15,26 +15,26 @@ class ChangeOldPasswordViewBody extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 24),
           child: Column(
             children: [
-              Text('تغيير كلمة السر ', style: Styles.textStyle18),
-                SizedBox(height: 4),
+             const Text('تغيير كلمة السر ', style: Styles.textStyle18),
+             const   SizedBox(height: 4),
               Text(
                 'قم بتغيير كلمة السر',
                 style: Styles.textStyle14.copyWith(color: Colors.grey),
               ),
-              SizedBox(height: 26),
-              CustomTextFieldWidget(
+             const SizedBox(height: 26),
+           const   CustomTextFieldWidget(
                 hintText: 'ادخل كلمة السر القديمة',
                 icon: Icons.remove_red_eye,
               ),
-              CustomTextFieldWidget(
+             const CustomTextFieldWidget(
                 hintText: 'ادخل كلمة السر الجديدة',
                 icon: Icons.remove_red_eye,
               ),
-              CustomTextFieldWidget(
+          const    CustomTextFieldWidget(
                 hintText: 'قم بإعادة كلمة السر الجديدة',
                 icon: Icons.remove_red_eye,
               ),
-                SizedBox(height: 26),
+            const    SizedBox(height: 26),
               DefaultButton(text: 'تغيير كلمة السر', press: () {}),
             ],
           ),

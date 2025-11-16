@@ -80,11 +80,11 @@ class _CustomSearchBusWidgetState extends State<CustomSearchBusWidget> {
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(16),
-        boxShadow: [
+        boxShadow:const [
           BoxShadow(
             color: Colors.black12,
             blurRadius: 6,
-            offset: const Offset(0, 3),
+            offset:  Offset(0, 3),
           ),
         ],
       ),
@@ -92,15 +92,15 @@ class _CustomSearchBusWidgetState extends State<CustomSearchBusWidget> {
         mainAxisSize: MainAxisSize.min,
         children: [
           CustomTextFieldSearch(onTap: () => _selectCity(true), text: fromCity),
-          SizedBox(height: 5),
-          Row(
+       const   SizedBox(height: 5),
+       const   Row(
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Icon(Icons.arrow_upward, size: 18, color: Color(0xff7D7B7B)),
               Icon(Icons.arrow_downward, size: 18, color: Color(0xff7D7B7B)),
             ],
           ),
-          SizedBox(height: 5),
+        const  SizedBox(height: 5),
 
           CustomTextFieldSearch(onTap: () => _selectCity(true), text: toCity),
           const SizedBox(height: 10),

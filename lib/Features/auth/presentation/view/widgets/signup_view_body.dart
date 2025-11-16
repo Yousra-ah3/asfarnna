@@ -29,23 +29,23 @@ class SignupViewBody extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 28),
             child: Column(
               children: [
-                CustomTextAuth(text: 'إنشاء حساب', color: Colors.black),
-                CustomTextAuth(
+               const CustomTextAuth(text: 'إنشاء حساب', color: Colors.black),
+               const CustomTextAuth(
                   text: ' مرحبا بك ,قم يإنشاء حساب',
                   color: kSecondColor,
                 ),
                 const SizedBox(height: 16),
-                CustomTextField(hintText: 'الإسم الكامل', icon: Icons.person),
-                CustomTextField(
+               const CustomTextField(hintText: 'الإسم الكامل', icon: Icons.person),
+               const CustomTextField(
                   hintText: 'رقم الهاتف',
                   icon: Icons.phone,
                   keyboardType: TextInputType.phone,
                 ),
-                CustomTextField(
+              const  CustomTextField(
                   hintText: 'رقم جواز السفر ',
                   icon: FontAwesomeIcons.passport,
                 ),
-                CustomTextField(
+             const   CustomTextField(
                   hintText: 'كلمة السر',
                   icon: Icons.remove_red_eye_sharp,
                 ),

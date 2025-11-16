@@ -20,8 +20,8 @@ class CustomButtonTextAddNewPassengers extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(Icons.add, color: kIconSettingColor),
-          SizedBox(width: 8),
+      const    Icon(Icons.add, color: kIconSettingColor),
+       const   SizedBox(width: 8),
           Text(
             'إضافة مسافر',
             style: Styles.textStyle14.copyWith(color: kIconSettingColor),

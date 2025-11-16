@@ -15,32 +15,32 @@ class EditPassengersViewBody extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 24),
           child: Column(
             children: [
-              Text('تعديل بياناتك', style: Styles.textStyle18),
+             const Text('تعديل بياناتك', style: Styles.textStyle18),
               Text(
                 'قم بتعديل بياناتك بشكل صحيح',
                 style: Styles.textStyle14.copyWith(color: Colors.grey),
               ),
-              SizedBox(height: 26),
+          const    SizedBox(height: 26),
 
-              CustomAddPassengersTextField(
+           const   CustomAddPassengersTextField(
                 hintText: 'الإسم كامل',
                 icon: Icons.person,
             keyboardType: TextInputType.name,
 
               ),
-              CustomAddPassengersTextField(
+            const  CustomAddPassengersTextField(
                 hintText: 'رقم الهاتف',
                 icon: Icons.phone,
               ),
-              CustomAddPassengersTextField(
+            const  CustomAddPassengersTextField(
                 hintText: 'رقم جواز السفر',
                 icon:  FontAwesomeIcons.idCard,
               ),
-              CustomAddPassengersTextField(
+           const   CustomAddPassengersTextField(
                 hintText: ' تاريخ الميلاد ',
                 icon: Icons.calendar_today,
               ),
-              SizedBox(height: 26),
+             const SizedBox(height: 26),
               DefaultButton(text: 'تعديل ', press: () {}),
             ],
           ),

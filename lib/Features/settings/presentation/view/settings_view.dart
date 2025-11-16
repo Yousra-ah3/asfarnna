@@ -8,7 +8,7 @@ class SettingsView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return const Scaffold(
       appBar: CustomAppBar(text: 'الإعدادات'),
       backgroundColor: kBackgroundColor,
       body: SettingsViewBody(),

@@ -22,15 +22,15 @@ class HomeViewBody extends StatelessWidget {
           ),
           Transform.translate(
             offset: const Offset(0, -28),
-            child: CustomSearchBusWidget(),
+            child:const CustomSearchBusWidget(),
           ),
-          Padding(
+        const  Padding(
             padding: EdgeInsetsGeometry.only(left: 210),
             child: CustomTitle(text: 'الرحلات المتاحة'),
           ),
-          SizedBox(height: 12),
+       const   SizedBox(height: 12),
           const AvailableTripCard(),
-          SizedBox(height: 10),
+       const   SizedBox(height: 10),
         ],
       ),
     );

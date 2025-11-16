@@ -14,9 +14,9 @@ class SlidingText extends StatelessWidget {
         return SlideTransition(
           position: slidingAnimation,
 
-          child: Column(
+          child:const Column(
             children: [
-              const Text(
+               Text(
                 'أسفارنا',
                 textAlign: TextAlign.center,
                 style: TextStyle(
@@ -26,7 +26,7 @@ class SlidingText extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 8),
-              const Text(
+               Text(
                 'وجهتك الأفضل لسفر سهل ومريح',
                 textAlign: TextAlign.center,
                 style: TextStyle(

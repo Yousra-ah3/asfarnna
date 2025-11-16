@@ -19,7 +19,7 @@ class CustomTextSignInWith extends StatelessWidget {
 
           textColor: Colors.black,
 
-          child: Row(
+          child: const Row(
             children: [
               Icon(Icons.g_mobiledata , color: kSecondColor,),
               SizedBox(width: 9),

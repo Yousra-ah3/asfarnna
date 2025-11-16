@@ -8,16 +8,16 @@ class BookingStatueRouterInfo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
+    return const Row(
       children: [
-        const Padding(
+         Padding(
           padding: EdgeInsets.symmetric(horizontal: 24),
           child: Icon(FontAwesomeIcons.bus, size: 28 , color: kPrimaryColor,),
         ),
         Text('صنعاء', style: Styles.textStyle12),
-        const SizedBox(width: 12),
-        const Icon(Icons.arrow_right_alt, size: 32),
-        const SizedBox(width: 12),
+         SizedBox(width: 12),
+         Icon(Icons.arrow_right_alt, size: 32),
+         SizedBox(width: 12),
         Text('جدة', style: Styles.textStyle12),
       ],
     );

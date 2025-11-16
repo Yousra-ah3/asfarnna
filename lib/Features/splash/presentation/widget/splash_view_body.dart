@@ -55,9 +55,15 @@ class _SplashViewBodyState extends State<SplashViewBody>
     animationController.forward();
   }
 
+  // void navigateToHome() {
+  //   Future.delayed( const Duration(seconds: 4), () {
+  //     GoRouter.of(context).push(AppRouter.kFirstView);
+  //   });
+  // }
   void navigateToHome() {
-    Future.delayed(Duration(seconds: 4), () {
-      GoRouter.of(context).push(AppRouter.kFirstView);
-    });
-  }
+  Future.delayed(const Duration(seconds: 4), () {
+    if (!mounted) return; // تحقق أن الـ State ما زال موجود
+    GoRouter.of(context).push(AppRouter.kFirstView);
+});
+}
 }

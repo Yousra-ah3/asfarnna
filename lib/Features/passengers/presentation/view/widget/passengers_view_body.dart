@@ -17,25 +17,25 @@ class PassengersViewBody extends StatelessWidget {
         textDirection: TextDirection.rtl,
         child: Column(
           children: [
-            SizedBox(height: 8),
+         const   SizedBox(height: 8),
             CustomSmallCard(
               child: Padding(
-                padding: EdgeInsets.only(right: 24),
+                padding: const EdgeInsets.only(right: 24),
                 child: ListTile(
-                  title: Text('صفاء بشير عزيز', style: Styles.textStyle14),
+                  title: const Text('صفاء بشير عزيز', style: Styles.textStyle14),
 
                   trailing: IconButton(
                     onPressed: () {
                       GoRouter.of(context).push(AppRouter.kEditPassengersView);
                     },
-                    icon: Icon(Icons.edit),
+                    icon:const  Icon(Icons.edit),
                   ),
-                  subtitle: Text('739367120', style: Styles.textStyle14),
+                  subtitle: const Text('739367120', style: Styles.textStyle14),
                 ),
               ),
             ),
-            SizedBox(height: 12),
-            CustomButtonTextAddNewPassengers(),
+          const  SizedBox(height: 12),
+         const   CustomButtonTextAddNewPassengers(),
           ],
         ),
       ),

@@ -29,7 +29,7 @@ class TripBookingDetailes extends StatelessWidget {
             ),
           ],
         ),
-        Divider(height: 38, color: Colors.grey, thickness: 1),
+     const   Divider(height: 38, color: Colors.grey, thickness: 1),
       ],
     );
   }

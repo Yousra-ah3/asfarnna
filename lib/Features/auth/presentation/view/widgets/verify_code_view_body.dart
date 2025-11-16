@@ -14,7 +14,7 @@ class VerifyCodeViewBody extends StatelessWidget {
       appBar: AppBar(
         
       //  centerTitle: true,
-        title: Text(
+        title: const Text(
           "Verification Code",
           // style: Theme.of(context)
           //     .textTheme
@@ -25,11 +25,11 @@ class VerifyCodeViewBody extends StatelessWidget {
       ),
       body: Container(
         padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 30),
-        child: ListView(children: [
+        child: ListView(children: const [
           //  CustomTextTitleAuth(
           //   text: "Check Code".tr,
           // ),
-          const SizedBox(
+           SizedBox(
             height: 10,
           ),
           //  CustomTextBodyAuth(
@@ -53,7 +53,7 @@ class VerifyCodeViewBody extends StatelessWidget {
         //    //   controller.goToResetPassword();
         //     }, // end onSubmit
         //   ),
-          const SizedBox(
+           SizedBox(
             height: 30,
           ),
         ]),

@@ -17,10 +17,10 @@ class ResultSearchTrip extends StatelessWidget {
         textDirection: TextDirection.rtl,
         child: Column(
           children: [
-            CustomTripCardHeader(),
-            CustomTripCardRouteInfo(),
+          const  CustomTripCardHeader(),
+           const CustomTripCardRouteInfo(),
 
-            Row(
+          const  Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 CustomTripCardTimeInfo(text: 'موعد الحضور', timeText: '05:00'),
@@ -32,9 +32,9 @@ class ResultSearchTrip extends StatelessWidget {
               ],
             ),
 
-            Divider(height: 38, color: Colors.grey, thickness: 1),
-            Text("27,000 ريال يمني"),
-            SizedBox(height: 18),
+         const   Divider(height: 38, color: Colors.grey, thickness: 1),
+        const    Text("27,000 ريال يمني"),
+          const  SizedBox(height: 18),
             DefaultButton(
               press: () {
                 GoRouter.of(context).push(AppRouter.kChoosePassengersView);

@@ -16,10 +16,10 @@ class ChossePassengersForBookingView extends StatelessWidget {
           onPressed: () {
             GoRouter.of(context).pop();
           },
-          icon: Icon(Icons.arrow_back, color: Colors.white),
+          icon:const Icon(Icons.arrow_back, color: Colors.white),
         ),
       ),
-      body: ChossePassengersForBookingViewBody(),
+      body:const ChossePassengersForBookingViewBody(),
     );
   }
 }

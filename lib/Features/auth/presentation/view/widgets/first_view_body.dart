@@ -1,4 +1,8 @@
 import 'package:asfarnna/core/widget/custom_container_logo.dart';
+
+
+
+
 import 'package:asfarnna/Features/auth/presentation/view/widgets/custom_text_first_view.dart';
 import 'package:asfarnna/core/utils/app_route.dart';
 import 'package:asfarnna/core/widget/default_button.dart';
@@ -18,7 +22,7 @@ class FirstViewBody extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-           
+      
               const CustomTextFirstView(),
               const SizedBox(height: 90),
               DefaultButton(
@@ -30,6 +34,8 @@ class FirstViewBody extends StatelessWidget {
               const SizedBox(height: 14),
               DefaultButton(
                 text: "إنشاء حساب",
+                
+                
                 press: () {
                   GoRouter.of(context).push(AppRouter.kSignUpView);
                 },

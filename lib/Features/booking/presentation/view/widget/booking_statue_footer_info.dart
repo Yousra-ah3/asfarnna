@@ -15,7 +15,7 @@ class BookingStatueFooterInfo extends StatelessWidget {
     return Row(
       children: [
         Icon(icon, size: 14, color: kIconSettingColor),
-        SizedBox(width: 4),
+      const  SizedBox(width: 4),
         Text(
           text,
           style: Styles.textStyle12.copyWith(color: kIconSettingColor),

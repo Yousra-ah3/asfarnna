@@ -30,20 +30,20 @@ class LoginViewBody extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 26),
             child: Column(
               children: [
-                CustomTextAuth(text: "تسجيل الدخول ", color: Colors.black),
-                CustomTextAuth(
+              const  CustomTextAuth(text: "تسجيل الدخول ", color: Colors.black),
+              const  CustomTextAuth(
                   text: "مرحبا بك , قم بتسجيل الدخول",
                   color: kSecondColor,
                 ),
                 const SizedBox(height: 30),
-                CustomTextField(hintText: "رقم الهاتف", icon: Icons.phone),
+             const   CustomTextField(hintText: "رقم الهاتف", icon: Icons.phone),
                 const SizedBox(height: 12),
-                CustomTextField(
+            const    CustomTextField(
                   hintText: 'كلمة السر',
                   icon: Icons.remove_red_eye_sharp,
                   keyboardType: TextInputType.emailAddress,
                 ),
-                CustomForgetPasswordText(),
+             const   CustomForgetPasswordText(),
 
                 const SizedBox(height: 18),
                 DefaultButton(
@@ -60,7 +60,7 @@ class LoginViewBody extends StatelessWidget {
                   },
                   buttonText: "إنشاء حساب",
                 ),
-                CustomTextSignInWith(),
+             const   CustomTextSignInWith(),
               ],
             ),
           ),

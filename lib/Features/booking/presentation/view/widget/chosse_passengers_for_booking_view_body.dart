@@ -19,27 +19,27 @@ class ChossePassengersForBookingViewBody extends StatelessWidget {
         children: [
           Expanded(
             child: SingleChildScrollView(
-              padding: EdgeInsets.only(top: 8, bottom: 20),
+              padding:const EdgeInsets.only(top: 8, bottom: 20),
               child: Column(
                 children: [
                   CustomSmallCard(
                     child: Padding(
-                      padding: EdgeInsets.only(right: 24),
+                      padding:const EdgeInsets.only(right: 24),
                       child: ListTile(
-                        title: Text(
+                        title:const Text(
                           'صفاء بشير عزيز',
                           style: Styles.textStyle14,
                         ),
-                        subtitle: Text('739367120', style: Styles.textStyle14),
+                        subtitle:const Text('739367120', style: Styles.textStyle14),
                         trailing: IconButton(
                           onPressed: () {},
-                          icon: Icon(Icons.check_box),
+                          icon:const Icon(Icons.check_box),
                         ),
                       ),
                     ),
                   ),
-                  SizedBox(height: 24),
-                  CustomButtonTextAddNewPassengers(returnToBooking: true),
+                const  SizedBox(height: 24),
+                const  CustomButtonTextAddNewPassengers(returnToBooking: true),
                 ],
               ),
             ),

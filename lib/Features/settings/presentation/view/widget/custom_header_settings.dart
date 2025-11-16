@@ -10,7 +10,7 @@ class CustomHeaderSetting extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 20),
 
-      child: Row(
+      child: const Row(
         children: [
           CircleAvatar(
             radius: 35,
@@ -18,10 +18,10 @@ class CustomHeaderSetting extends StatelessWidget {
               'assets/images/user.png',
             ), // صورة المستخدم
           ),
-          const SizedBox(width: 15),
+           SizedBox(width: 15),
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: const [
+            children:  [
               Text('صفاء بشير', style: Styles.textStyle14),
               SizedBox(height: 5),
               Text(

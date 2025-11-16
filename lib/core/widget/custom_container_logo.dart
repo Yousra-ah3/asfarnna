@@ -19,14 +19,14 @@ class CustomContainerLogo extends StatelessWidget {
     return Container(
       width: double.infinity,
       height: MediaQuery.of(context).size.height * 0.35,
-      decoration: BoxDecoration(
+      decoration:const BoxDecoration(
         color: kPrimaryColor,
-        borderRadius: const BorderRadius.only(
+        borderRadius:  BorderRadius.only(
           bottomLeft: Radius.circular(30),
           bottomRight: Radius.circular(30),
         ),
 
-        image: const DecorationImage(
+        image:  DecorationImage(
           image: AssetImage(AssestsData.logo),
           fit: BoxFit.cover,
         ),

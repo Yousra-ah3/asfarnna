@@ -29,9 +29,9 @@ class BookingStatusViewBody extends StatelessWidget {
               ],
             ),
 
-            CustomDetailesCard(
-              margin: const EdgeInsets.only(bottom: 14, top: 14),
-              padding: const EdgeInsets.only(
+          const  CustomDetailesCard(
+              margin:  EdgeInsets.only(bottom: 14, top: 14),
+              padding:  EdgeInsets.only(
                 top: 14,
                 bottom: 14,
                 left: 18,

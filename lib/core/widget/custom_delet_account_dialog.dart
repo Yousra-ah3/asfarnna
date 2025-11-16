@@ -42,20 +42,20 @@ class CustomModalDialog extends StatelessWidget {
                   // الجزء الوردي مع الأيقونة
                   Container(
                     width: double.infinity,
-                    padding: EdgeInsets.symmetric(vertical: 30),
-                    decoration: BoxDecoration(
-                      color: const Color(0xffefbdc2),
+                    padding:const EdgeInsets.symmetric(vertical: 30),
+                    decoration: const BoxDecoration(
+                      color:  Color(0xffefbdc2),
                       borderRadius: BorderRadius.only(
                         topLeft: Radius.circular(20),
                         topRight: Radius.circular(20),
                       ),
                     ),
-                    child: Icon(icon, size: 60, color: Color(0xffe41e39)),
+                    child: Icon(icon, size: 60, color: const Color(0xffe41e39)),
                   ),
                   // الجزء الأبيض مع النص والأزرار
                   Container(
-                    padding: EdgeInsets.all(22),
-                    decoration: BoxDecoration(
+                    padding:const EdgeInsets.all(22),
+                    decoration:const BoxDecoration(
                       color: Color(0xfff1efef),
                       borderRadius: BorderRadius.only(
                         bottomLeft: Radius.circular(20),
@@ -69,7 +69,7 @@ class CustomModalDialog extends StatelessWidget {
                           textAlign: TextAlign.center,
                           style: Styles.textStyle14,
                         ),
-                        SizedBox(height: 24),
+                    const    SizedBox(height: 24),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                           children: [
@@ -91,7 +91,7 @@ class CustomModalDialog extends StatelessWidget {
                                 ),
                               ),
                             ),
-                            SizedBox(width: 16),
+                       const     SizedBox(width: 16),
                             Expanded(
                               child: ElevatedButton(
                                 onPressed: onCancel,

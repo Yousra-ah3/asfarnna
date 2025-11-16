@@ -19,7 +19,7 @@ class PassengerInfoCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: kWhiteColor,
             borderRadius: BorderRadius.circular(30),
-            boxShadow: [
+            boxShadow: const [
               BoxShadow(
                 color: Colors.black12,
                 blurRadius: 4,
@@ -44,7 +44,7 @@ class PassengerInfoCard extends StatelessWidget {
             ],
           ),
         ),
-        SizedBox(height: 16),
+     const   SizedBox(height: 16),
       ],
     );
   }

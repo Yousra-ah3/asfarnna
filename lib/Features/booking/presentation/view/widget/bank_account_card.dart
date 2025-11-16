@@ -18,32 +18,32 @@ class BankAccountCard extends StatelessWidget {
 
             style: Styles.textStyle14.copyWith(fontWeight: FontWeight.bold),
           ),
-          SizedBox(height: 12),
-          CustomTextWidgetBankAccount(
+       const   SizedBox(height: 12),
+       const   CustomTextWidgetBankAccount(
             accountName:
                 ' بنك الكريمي '
                 ' (يمني)',
             accountNumber: '2888654378007',
           ),
-          CustomTextWidgetBankAccount(
+        const  CustomTextWidgetBankAccount(
             accountName:
                 ' بنك الكريمي '
                 ' (سعودي)',
             accountNumber: '8765876543987',
           ),
 
-          CustomTextWidgetBankAccount(
+       const   CustomTextWidgetBankAccount(
             accountName:
                 'ون كاش'
                 ' (يمني)',
             accountNumber: '2888654378007',
           ),
-          SizedBox(height: 12),
+        const   SizedBox(height: 12),
           GestureDetector(
             onTap: () {
               showModalBottomSheet(
                 context: context,
-                shape: RoundedRectangleBorder(
+                shape: const RoundedRectangleBorder(
                   borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
                 ),
                 builder: (_) => const AttachTransferDialog(),
@@ -52,8 +52,8 @@ class BankAccountCard extends StatelessWidget {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.download_outlined , size: 18 , color: kIconSettingColor,),
-                SizedBox(width: 4,),
+             const   Icon(Icons.download_outlined , size: 18 , color: kIconSettingColor,),
+             const   SizedBox(width: 4,),
                 Text(
                   'أرفق سند الحوالة ',
                   style: Styles.textStyle14.copyWith(color: kIconSettingColor),

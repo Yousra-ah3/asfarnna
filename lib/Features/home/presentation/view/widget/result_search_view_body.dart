@@ -7,7 +7,7 @@ class ResultSearchViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    DateTime selectedDate = DateTime.now();
+    final DateTime selectedDate = DateTime.now();
 
     return SingleChildScrollView(
       child: Column(

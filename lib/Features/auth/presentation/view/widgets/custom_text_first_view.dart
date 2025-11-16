@@ -6,12 +6,12 @@ class CustomTextFirstView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Align(
+    return  const Align(
       alignment: Alignment.centerRight, // يضع النص على الجهة اليمنى
       child: Text(
         "أهلاً بك في تطبيق أسفارنا\nالرجاء تسجيل الدخول أو إنشاء حساب إذا لم يكن لديك حساب",
         textAlign: TextAlign.right,
-        style: const TextStyle(
+        style:  TextStyle(
           fontFamily: kAlmarai,
           fontSize: 18,
           fontWeight: FontWeight.w500,

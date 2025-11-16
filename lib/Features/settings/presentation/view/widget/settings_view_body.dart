@@ -18,44 +18,44 @@ class SettingsViewBody extends StatelessWidget {
         textDirection: TextDirection.rtl,
         child: Column(
           children: [
-            CustomHeaderSetting(),
+          const  CustomHeaderSetting(),
             // قائمة الإعدادات
             Column(
               children: [
                 CustomSettingsCard(
                   text: 'تغيير كلمة الاسم',
-                  icon: Icon(Icons.lock),
+                  icon: const Icon(Icons.lock),
                   onTap: () => GoRouter.of(
                     context,
                   ).push(AppRouter.kChangeOldPasswordView),
                 ),
-                CustomSettingsCard(
+           const     CustomSettingsCard(
                   text: 'عن التطبيق',
                   icon: Icon(Icons.info_outline),
                 ),
-                CustomSettingsCard(
+            const    CustomSettingsCard(
                   text: 'خدماتنا',
                   icon: Icon(Icons.design_services),
                 ),
-                CustomSettingsCard(
+              const  CustomSettingsCard(
                   text: 'سياسة الخصوصية',
                   icon: Icon(Icons.warning_amber_rounded),
                 ),
-                CustomSettingsCard(
+            const    CustomSettingsCard(
                   text: 'الشروط والأحكام',
                   icon: Icon(Icons.description_outlined),
                 ),
-                CustomSettingsCard(
+             const   CustomSettingsCard(
                   text: 'المساعدة والدعم',
                   icon: Icon(Icons.help_outline),
                 ),
-                CustomSettingsCard(
+             const   CustomSettingsCard(
                   text: 'رقم الحجز المباشر',
                   icon: Icon(Icons.phone),
                 ),
                 CustomSettingsCard(
                   text: 'حذف الحساب',
-                  icon: Icon(Icons.delete_forever),
+                  icon: const Icon(Icons.delete_forever),
                   color: Colors.red,
                   onTap: () {
                     showDialog(
@@ -96,7 +96,7 @@ class SettingsViewBody extends StatelessWidget {
                         ),
                       );
                     },
-                    child: Text('تسجيل الخروج', style: Styles.textStyle14),
+                    child: const Text('تسجيل الخروج', style: Styles.textStyle14),
                   ),
                 ),
               ],

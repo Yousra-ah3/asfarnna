@@ -29,23 +29,23 @@ class SimpleBlackDialog extends StatelessWidget {
           color: kPrimaryColor,
           borderRadius: BorderRadius.circular(20),
         ),
-        padding: EdgeInsets.all(20),
+        padding:const EdgeInsets.all(20),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-              SizedBox(height: 12),
+           const   SizedBox(height: 12),
             Text(
               title,
               textAlign: TextAlign.center,
               style: Styles.textStyle18.copyWith(color: kWhiteColor)
             ),
-            SizedBox(height: 12),
+         const   SizedBox(height: 12),
             Text(
               message,
               textAlign: TextAlign.center,
               style:  Styles.textStyle14.copyWith(color: kIconSettingColor)
             ),
-            SizedBox(height: 24),
+        const    SizedBox(height: 24),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
@@ -61,7 +61,7 @@ class SimpleBlackDialog extends StatelessWidget {
                     child: Text(cancelText, style:  Styles.textStyle16.copyWith(color: Colors.black)),
                   ),
                 ),
-                SizedBox(width: 15),
+              const  SizedBox(width: 15),
                 Expanded(
                   child: ElevatedButton(
                     onPressed: onConfirm,

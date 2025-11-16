@@ -25,13 +25,13 @@ class ForgetPasswordBody extends StatelessWidget {
           child: SingleChildScrollView(
             child: Column(
               children: [
-                CustomTextAuth(text:"التأكد من رقم الهاتف", color: Colors.black),
-                CustomTextAuth(
+              const  CustomTextAuth(text:"التأكد من رقم الهاتف", color: Colors.black),
+            const    CustomTextAuth(
                   text: "الرجاء إعادة إدخال رقم الهاتف للتأكد من صحته",
                   color: kSecondColor,
                 ),
                 const SizedBox(height: 32),
-                CustomTextField(hintText: "رقم الهاتف", icon: Icons.phone),
+              const  CustomTextField(hintText: "رقم الهاتف", icon: Icons.phone),
                     
                 
                 const SizedBox(height: 28),

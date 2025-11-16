@@ -8,7 +8,7 @@ class PassengersView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return const Scaffold(
       backgroundColor: kBackgroundColor,
       appBar: CustomAppBar(text: 'المسافرين',),
       body: PassengersViewBody(),

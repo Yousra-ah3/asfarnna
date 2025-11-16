@@ -32,24 +32,24 @@ class _BookingDetailsViewBodyState extends State<BookingDetailsViewBody> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              CustomTitle(text: 'بيانات المسافر'),
+         const     CustomTitle(text: 'بيانات المسافر'),
               const SizedBox(height: 14),
               const PassengerInfoCard(text: 'الإسم', iconData: Icons.person),
               const PassengerInfoCard(
                 text: 'رقم الجواز',
                 iconData: Icons.badge,
               ),
-              CustomTitle(text: 'تفاصيل الرحلة'),
-              CustomDetailesCard(
-                margin: const EdgeInsets.only(bottom: 14, top: 14),
-                padding: const EdgeInsets.only(
+          const    CustomTitle(text: 'تفاصيل الرحلة'),
+          const    CustomDetailesCard(
+                margin:  EdgeInsets.only(bottom: 14, top: 14),
+                padding:  EdgeInsets.only(
                   top: 14,
                   bottom: 14,
                   left: 18,
                   right: 20,
                 ),
                 child: Column(
-                  children: const [
+                  children:  [
                     TripBookingDetailes(
                       title: 'اسم الشركة',
                       subTitle: 'باصات المتصدر للنقل',
@@ -75,18 +75,18 @@ class _BookingDetailsViewBodyState extends State<BookingDetailsViewBody> {
                   ],
                 ),
               ),
-              CustomTitle(text: 'تفاصيل الدفع'),
+            const  CustomTitle(text: 'تفاصيل الدفع'),
 
-              CustomDetailesCard(
-                margin: const EdgeInsets.only(bottom: 14, top: 14),
-                padding: const EdgeInsets.only(
+          const    CustomDetailesCard(
+                margin:  EdgeInsets.only(bottom: 14, top: 14),
+                padding:  EdgeInsets.only(
                   top: 14,
                   bottom: 14,
                   left: 18,
                   right: 20,
                 ),
                 child: Column(
-                  children: const [
+                  children:  [
                     TripBookingDetailes(title: 'عدد المقاعد', subTitle: '1'),
                     TripBookingDetailes(
                       title: 'سعر التذكرة',
@@ -100,7 +100,7 @@ class _BookingDetailsViewBodyState extends State<BookingDetailsViewBody> {
                   ],
                 ),
               ),
-              CustomTitle(text: 'طريقة الدفع'),
+            const  CustomTitle(text: 'طريقة الدفع'),
 
               CustomDetailesCard(
                 margin: const EdgeInsets.only(bottom: 14, top: 14),

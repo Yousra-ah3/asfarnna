@@ -19,7 +19,7 @@ class CustomTextSignUpOrSignIn extends StatelessWidget {
                 color:Colors.red, fontWeight: FontWeight.bold , fontFamily: kAlmarai),
           ),
         ),
-        Text(textOne , style: TextStyle(fontFamily: kAlmarai , ),),
+        Text(textOne , style:const TextStyle(fontFamily: kAlmarai , ),),
        
       ],
     );
